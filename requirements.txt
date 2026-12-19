@@ -1,0 +1,5 @@
+aiogram==3.17.0
+aiohttp==3.11.3
+deep-translator==1.11.4
+nest-asyncio==1.6.0
+python-dotenv==1.0.1
